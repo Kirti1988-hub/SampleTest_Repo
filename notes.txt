@@ -1,0 +1,4 @@
+
+Git is used for version control
+GitHub is used for host repositories
+This is my first GitHub assignment
